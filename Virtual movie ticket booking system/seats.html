@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Select Seats</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topBar">
+  Welcome, <span id="welcomeUser"></span>
+  <button class="logoutBtn" onclick="logout()">Logout</button>
+</div>
+
+<h2 class="title">Select Date & Seats</h2>
+
+<div class="dateBox">
+  <label>Select Date:</label>
+  <input type="date" id="bookingDate" onchange="loadBookedSeats()">
+</div>
+
+<div class="screen">SCREEN THIS WAY</div>
+
+<div class="seats">
+   <!-- Row A -->
+  <div class="seat" onclick="toggleSeat(this)">A1</div>
+  <div class="seat" onclick="toggleSeat(this)">A2</div>
+  <div class="seat" onclick="toggleSeat(this)">A3</div>
+  <div class="seat" onclick="toggleSeat(this)">A4</div>
+  <div class="seat" onclick="toggleSeat(this)">A5</div>
+  <div class="seat" onclick="toggleSeat(this)">A6</div>
+  <div class="seat" onclick="toggleSeat(this)">A7</div>
+  <div class="seat" onclick="toggleSeat(this)">A8</div>
+  <div class="seat" onclick="toggleSeat(this)">A9</div>
+  <div class="seat" onclick="toggleSeat(this)">A10</div>
+  <div class="seat" onclick="toggleSeat(this)">A11</div>
+  <div class="seat" onclick="toggleSeat(this)">A12</div>
+  <div class="seat" onclick="toggleSeat(this)">A13</div>
+  <div class="seat" onclick="toggleSeat(this)">A14</div>
+  <div class="seat" onclick="toggleSeat(this)">A15</div>
+  <div class="seat" onclick="toggleSeat(this)">A16</div>
+  <div class="seat" onclick="toggleSeat(this)">A17</div>
+  <div class="seat" onclick="toggleSeat(this)">A18</div>
+  <div class="seat" onclick="toggleSeat(this)">A19</div>
+  <div class="seat" onclick="toggleSeat(this)">A20</div>
+
+
+  <!-- Row B -->
+  <div class="seat" onclick="toggleSeat(this)">B1</div>
+  <div class="seat" onclick="toggleSeat(this)">B2</div>
+  <div class="seat" onclick="toggleSeat(this)">B3</div>
+  <div class="seat" onclick="toggleSeat(this)">B4</div>
+  <div class="seat" onclick="toggleSeat(this)">B5</div>
+  <div class="seat" onclick="toggleSeat(this)">B6</div>
+  <div class="seat" onclick="toggleSeat(this)">B7</div>
+  <div class="seat" onclick="toggleSeat(this)">B8</div>
+  <div class="seat" onclick="toggleSeat(this)">B9</div>
+  <div class="seat" onclick="toggleSeat(this)">B10</div>
+  <div class="seat" onclick="toggleSeat(this)">B11</div>
+  <div class="seat" onclick="toggleSeat(this)">B12</div>
+  <div class="seat" onclick="toggleSeat(this)">B13</div>
+  <div class="seat" onclick="toggleSeat(this)">B14</div>
+  <div class="seat" onclick="toggleSeat(this)">B15</div>
+  <div class="seat" onclick="toggleSeat(this)">B16</div>
+  <div class="seat" onclick="toggleSeat(this)">B17</div>
+  <div class="seat" onclick="toggleSeat(this)">B18</div>
+  <div class="seat" onclick="toggleSeat(this)">B19</div>
+  <div class="seat" onclick="toggleSeat(this)">B20</div>
+
+  <!-- Row C -->
+  <div class="seat" onclick="toggleSeat(this)">C1</div>
+  <div class="seat" onclick="toggleSeat(this)">C2</div>
+  <div class="seat" onclick="toggleSeat(this)">C3</div>
+  <div class="seat" onclick="toggleSeat(this)">C4</div>
+  <div class="seat" onclick="toggleSeat(this)">C5</div>
+  <div class="seat" onclick="toggleSeat(this)">C6</div>
+  <div class="seat" onclick="toggleSeat(this)">C7</div>
+  <div class="seat" onclick="toggleSeat(this)">C8</div>
+  <div class="seat" onclick="toggleSeat(this)">C9</div>
+  <div class="seat" onclick="toggleSeat(this)">C10</div>
+  <div class="seat" onclick="toggleSeat(this)">C11</div>
+  <div class="seat" onclick="toggleSeat(this)">C12</div>
+  <div class="seat" onclick="toggleSeat(this)">C13</div>
+  <div class="seat" onclick="toggleSeat(this)">C14</div>
+  <div class="seat" onclick="toggleSeat(this)">C15</div>
+  <div class="seat" onclick="toggleSeat(this)">C16</div>
+  <div class="seat" onclick="toggleSeat(this)">C17</div>
+  <div class="seat" onclick="toggleSeat(this)">C18</div>
+  <div class="seat" onclick="toggleSeat(this)">C19</div>
+  <div class="seat" onclick="toggleSeat(this)">C20</div>
+
+  <!-- Row D -->
+  <div class="seat" onclick="toggleSeat(this)">D1</div>
+  <div class="seat" onclick="toggleSeat(this)">D2</div>
+  <div class="seat" onclick="toggleSeat(this)">D3</div>
+  <div class="seat" onclick="toggleSeat(this)">D4</div>
+  <div class="seat" onclick="toggleSeat(this)">D5</div>
+  <div class="seat" onclick="toggleSeat(this)">D6</div>
+  <div class="seat" onclick="toggleSeat(this)">D7</div>
+  <div class="seat" onclick="toggleSeat(this)">D8</div>
+  <div class="seat" onclick="toggleSeat(this)">D9</div>
+  <div class="seat" onclick="toggleSeat(this)">D10</div>
+  <div class="seat" onclick="toggleSeat(this)">D11</div>
+  <div class="seat" onclick="toggleSeat(this)">D12</div>
+  <div class="seat" onclick="toggleSeat(this)">D13</div>
+  <div class="seat" onclick="toggleSeat(this)">D14</div>
+  <div class="seat" onclick="toggleSeat(this)">D15</div>
+  <div class="seat" onclick="toggleSeat(this)">D16</div>
+  <div class="seat" onclick="toggleSeat(this)">D17</div>
+  <div class="seat" onclick="toggleSeat(this)">D18</div>
+  <div class="seat" onclick="toggleSeat(this)">D19</div>
+  <div class="seat" onclick="toggleSeat(this)">D20</div>
+
+ <!-- Row E -->
+  <div class="seat" onclick="toggleSeat(this)">E1</div>
+  <div class="seat" onclick="toggleSeat(this)">E2</div>
+  <div class="seat" onclick="toggleSeat(this)">E3</div>
+  <div class="seat" onclick="toggleSeat(this)">E4</div>
+  <div class="seat" onclick="toggleSeat(this)">E5</div>
+  <div class="seat" onclick="toggleSeat(this)">E6</div>
+  <div class="seat" onclick="toggleSeat(this)">E7</div>
+  <div class="seat" onclick="toggleSeat(this)">E8</div>
+  <div class="seat" onclick="toggleSeat(this)">E9</div>
+  <div class="seat" onclick="toggleSeat(this)">E10</div>
+  <div class="seat" onclick="toggleSeat(this)">E11</div>
+  <div class="seat" onclick="toggleSeat(this)">E12</div>
+  <div class="seat" onclick="toggleSeat(this)">E13</div>
+  <div class="seat" onclick="toggleSeat(this)">E14</div>
+  <div class="seat" onclick="toggleSeat(this)">E15</div>
+  <div class="seat" onclick="toggleSeat(this)">E16</div>
+  <div class="seat" onclick="toggleSeat(this)">E17</div>
+  <div class="seat" onclick="toggleSeat(this)">E18</div>
+  <div class="seat" onclick="toggleSeat(this)">E19</div>
+  <div class="seat" onclick="toggleSeat(this)">E20</div>
+
+ <!-- Row F -->
+  <div class="seat" onclick="toggleSeat(this)">F1</div>
+  <div class="seat" onclick="toggleSeat(this)">F2</div>
+  <div class="seat" onclick="toggleSeat(this)">F3</div>
+  <div class="seat" onclick="toggleSeat(this)">F4</div>
+  <div class="seat" onclick="toggleSeat(this)">F5</div>
+  <div class="seat" onclick="toggleSeat(this)">F6</div>
+  <div class="seat" onclick="toggleSeat(this)">F7</div>
+  <div class="seat" onclick="toggleSeat(this)">F8</div>
+  <div class="seat" onclick="toggleSeat(this)">F9</div>
+  <div class="seat" onclick="toggleSeat(this)">F10</div>
+  <div class="seat" onclick="toggleSeat(this)">F11</div>
+  <div class="seat" onclick="toggleSeat(this)">F12</div>
+  <div class="seat" onclick="toggleSeat(this)">F13</div>
+  <div class="seat" onclick="toggleSeat(this)">F14</div>
+  <div class="seat" onclick="toggleSeat(this)">F15</div>
+  <div class="seat" onclick="toggleSeat(this)">F16</div>
+  <div class="seat" onclick="toggleSeat(this)">F17</div>
+  <div class="seat" onclick="toggleSeat(this)">F18</div>
+  <div class="seat" onclick="toggleSeat(this)">F19</div>
+  <div class="seat" onclick="toggleSeat(this)">F20</div>
+
+</div>
+
+<div class="liveInfo">
+  Selected Seats: <span id="seatCount">0</span><br>
+  Total Price: ₹<span id="totalPrice">0</span>
+</div>
+
+<button class="proceed" onclick="goSummary()">Proceed</button>
+
+<script src="script.js"></script>
+</body>
+</html>

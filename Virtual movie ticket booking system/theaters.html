@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Select Theatre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topBar">
+  Welcome, <span id="welcomeUser"></span>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<h2 class="title">Select Theatre (Hyderabad)</h2>
+
+<div class="movies">
+
+  <div class="movie" onclick="selectTheatre('PVR Inorbit Mall - Hitech City')">
+    <h3>PVR Inorbit Mall</h3><p>Hitech City</p>
+  </div>
+
+  <div class="movie" onclick="selectTheatre('AMB Cinemas - Gachibowli')">
+    <h3>AMB Cinemas</h3><p>Gachibowli</p>
+  </div>
+
+  <div class="movie" onclick="selectTheatre('Prasads Multiplex - Necklace Road')">
+    <h3>Prasads Multiplex</h3><p>Necklace Road</p>
+  </div>
+
+  <div class="movie" onclick="selectTheatre('Asian CinePlanet - Kompally')">
+    <h3>Asian CinePlanet</h3><p>Kompally</p>
+  </div>
+
+  <div class="movie" onclick="selectTheatre('Cinepolis - Manjeera Mall')">
+    <h3>Cinepolis</h3><p>Manjeera Mall</p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

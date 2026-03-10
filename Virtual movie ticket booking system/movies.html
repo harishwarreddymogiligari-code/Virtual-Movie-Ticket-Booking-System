@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Movies</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topBar">
+  Welcome, <span id="welcomeUser"></span>
+  <div>
+    <button class="historyBtn" onclick="goHistory()">History</button>
+    <button class="logoutBtn" onclick="logout()">Logout</button>
+  </div>
+</div>
+
+<h2 class="title">Available Movies</h2>
+
+<div class="movies">
+  <div class="movie" onclick="selectMovie('Paradise',300)">
+    <h3>Paradise</h3><p>₹300</p>
+  </div>
+
+  <div class="movie" onclick="selectMovie('Peddi',250)">
+    <h3>Peddi</h3><p>₹250</p>
+  </div>
+
+  <div class="movie" onclick="selectMovie('Ustaad bhagat singh',180)">
+    <h3>Ustaad bhagat singh</h3><p>₹180</p>
+  </div>
+
+  <div class="movie" onclick="selectMovie('Toxic',250)">
+    <h3>Toxic</h3><p>₹250</p>
+  </div>
+
+  <div class="movie" onclick="selectMovie('Dhurandhar 2',250)">
+    <h3>Dhurandhar 2</h3><p>₹250</p>
+  </div>
+
+  <div class="movie" onclick="selectMovie('Decoit',200)">
+    <h3>Decoit</h3><p>₹200</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
